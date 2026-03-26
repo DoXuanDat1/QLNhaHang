@@ -1,0 +1,606 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\Interface\\Admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QLNhaHang\\Interface\\Admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/D__KI1_NAM3_BTL_QLNHAHANG_QLNHAHANG_BIN_DEBUG_DATABASE_QLNH.MDF/True/SqlTable/dbo.KhachHang.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/D__KI1_NAM3_BTL_QLNHAHANG_QLNHAHANG_BIN_DEBUG_DATABASE_QLNH.MDF/True/SqlTable/dbo.NhanVien.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\qlnhahang\\interface\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:qlnhahang\\interface\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\qlnhahang\\interface\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:qlnhahang\\interface\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\qlnhahang\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:qlnhahang\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QLNhanVien\\LuongNVControl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QLNhaHang\\QLNhanVien\\LuongNVControl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QLNhaHang\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\Classes\\Database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QLNhaHang\\Classes\\Database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\qlnhahang\\qlnhanvien\\usercontrolnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:qlnhahang\\qlnhanvien\\usercontrolnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\qlnhahang\\qlnhanvien\\xathainhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:qlnhahang\\qlnhanvien\\xathainhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QLNhanVien\\UserControlNhanVien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QLNhaHang\\QLNhanVien\\UserControlNhanVien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QLNhanVien\\AddNhanVien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QLNhaHang\\QLNhanVien\\AddNhanVien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\qlnhahang\\qlnhanvien\\luongnvcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:qlnhahang\\qlnhanvien\\luongnvcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QLNhaHang\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QLNhanVien\\ChamCongNV.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QLNhaHang\\QLNhanVien\\ChamCongNV.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QLNhanVien\\LichLamViecControl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QLNhaHang\\QLNhanVien\\LichLamViecControl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QLNhanVien\\LuongNVControl.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QLNhaHang\\QLNhanVien\\LuongNVControl.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QLNhanVien\\SuaThongTinNV.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QLNhaHang\\QLNhanVien\\SuaThongTinNV.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\qlnhahang\\khachhang\\usercontrolkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:qlnhahang\\khachhang\\usercontrolkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\qlnhahang\\khachhang\\themkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:qlnhahang\\khachhang\\themkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\qlnhahang\\khachhang\\suakhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:qlnhahang\\khachhang\\suakhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\KhachHang\\UserControlKhachHang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QLNhaHang\\KhachHang\\UserControlKhachHang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\qlnhahang\\quanlykho\\qlxuatkho_ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:qlnhahang\\quanlykho\\qlxuatkho_ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\qlnhahang\\quanlykho\\qlnhapkho_ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:qlnhahang\\quanlykho\\qlnhapkho_ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\qlnhahang\\quanlykho\\qlnhacungcap_ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:qlnhahang\\quanlykho\\qlnhacungcap_ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\qlnhahang\\quanlykho\\qlnguyenlieu_ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:qlnhahang\\quanlykho\\qlnguyenlieu_ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\qlnhahang\\quanlykho\\qlkho_control_ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:qlnhahang\\quanlykho\\qlkho_control_ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\DGVNhanVien\\ChiTiet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QLNhaHang\\DGVNhanVien\\ChiTiet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\DGVNhanVien\\ChiTiet.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QLNhaHang\\DGVNhanVien\\ChiTiet.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\qlnhahang\\dgvnhanvien\\chitiet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:qlnhahang\\dgvnhanvien\\chitiet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\qlnhahang\\baocaodoanhthu\\bcchi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:qlnhahang\\baocaodoanhthu\\bcchi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\qlnhahang\\baocaodoanhthu\\bcdoanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:qlnhahang\\baocaodoanhthu\\bcdoanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\qlnhahang\\baocaodoanhthu\\bcmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:qlnhahang\\baocaodoanhthu\\bcmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QLNhaHang\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QuanLyKho\\Model\\ChiTietHDNhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QLNhaHang\\QuanLyKho\\Model\\ChiTietHDNhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QuanLyKho\\Model\\HoaDon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QLNhaHang\\QuanLyKho\\Model\\HoaDon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\KhachHang\\ThemKhachHang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QLNhaHang\\KhachHang\\ThemKhachHang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 311,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Admin.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\Interface\\Admin.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\Interface\\Admin.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\Interface\\Admin.cs [Design]",
+              "RelativeToolTip": "QLNhaHang\\Interface\\Admin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T17:07:32.943Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NhanVien.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\Interface\\NhanVien.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\Interface\\NhanVien.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\Interface\\NhanVien.cs [Design]",
+              "RelativeToolTip": "QLNhaHang\\Interface\\NhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T17:08:14.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\Form1.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\Form1.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\Form1.cs [Design]",
+              "RelativeToolTip": "QLNhaHang\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T17:21:19.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LuongNVControl.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QLNhanVien\\LuongNVControl.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\QLNhanVien\\LuongNVControl.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QLNhanVien\\LuongNVControl.cs",
+              "RelativeToolTip": "QLNhaHang\\QLNhanVien\\LuongNVControl.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAowIkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-18T14:20:57.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\Form1.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\Form1.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\Form1.cs",
+              "RelativeToolTip": "QLNhaHang\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-19T06:27:29.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\Interface\\Admin.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\Interface\\Admin.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\Interface\\Admin.cs",
+              "RelativeToolTip": "QLNhaHang\\Interface\\Admin.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAD4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:37:57.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Database.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\Classes\\Database.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\Classes\\Database.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\Classes\\Database.cs",
+              "RelativeToolTip": "QLNhaHang\\Classes\\Database.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-19T07:16:58.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserControlNhanVien.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QLNhanVien\\UserControlNhanVien.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\QLNhanVien\\UserControlNhanVien.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QLNhanVien\\UserControlNhanVien.cs [Design]",
+              "RelativeToolTip": "QLNhaHang\\QLNhanVien\\UserControlNhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T18:49:43.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "XaThaiNhanVien.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QLNhanVien\\XaThaiNhanVien.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\QLNhanVien\\XaThaiNhanVien.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QLNhanVien\\XaThaiNhanVien.cs [Design]",
+              "RelativeToolTip": "QLNhaHang\\QLNhanVien\\XaThaiNhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T19:02:59.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserControlNhanVien.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QLNhanVien\\UserControlNhanVien.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\QLNhanVien\\UserControlNhanVien.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QLNhanVien\\UserControlNhanVien.cs",
+              "RelativeToolTip": "QLNhaHang\\QLNhanVien\\UserControlNhanVien.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T18:45:42.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AddNhanVien.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QLNhanVien\\AddNhanVien.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\QLNhanVien\\AddNhanVien.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QLNhanVien\\AddNhanVien.cs",
+              "RelativeToolTip": "QLNhaHang\\QLNhanVien\\AddNhanVien.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAcwLwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T18:29:03.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LuongNVControl.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QLNhanVien\\LuongNVControl.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\QLNhanVien\\LuongNVControl.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QLNhanVien\\LuongNVControl.cs [Design]",
+              "RelativeToolTip": "QLNhaHang\\QLNhanVien\\LuongNVControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T18:04:15.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\Program.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\Program.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\Program.cs",
+              "RelativeToolTip": "QLNhaHang\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAASwBYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T15:14:06.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ChamCongNV.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QLNhanVien\\ChamCongNV.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\QLNhanVien\\ChamCongNV.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QLNhanVien\\ChamCongNV.cs",
+              "RelativeToolTip": "QLNhaHang\\QLNhanVien\\ChamCongNV.cs",
+              "ViewState": "AgIAAOMAAAAAAAAAAAAAwAkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T01:06:58.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LichLamViecControl.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QLNhanVien\\LichLamViecControl.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\QLNhanVien\\LichLamViecControl.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QLNhanVien\\LichLamViecControl.cs",
+              "RelativeToolTip": "QLNhaHang\\QLNhanVien\\LichLamViecControl.cs",
+              "ViewState": "AgIAAEQBAAAAAAAAAAAQwF8BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T01:13:49.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LuongNVControl.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QLNhanVien\\LuongNVControl.Designer.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\QLNhanVien\\LuongNVControl.Designer.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QLNhanVien\\LuongNVControl.Designer.cs",
+              "RelativeToolTip": "QLNhaHang\\QLNhanVien\\LuongNVControl.Designer.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T01:32:50.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SuaThongTinNV.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QLNhanVien\\SuaThongTinNV.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\QLNhanVien\\SuaThongTinNV.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QLNhanVien\\SuaThongTinNV.cs",
+              "RelativeToolTip": "QLNhaHang\\QLNhanVien\\SuaThongTinNV.cs",
+              "ViewState": "AgIAAPQAAAAAAAAAAAA3wAUBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T01:20:26.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserControlKhachHang.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\KhachHang\\UserControlKhachHang.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\KhachHang\\UserControlKhachHang.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\KhachHang\\UserControlKhachHang.cs [Design]",
+              "RelativeToolTip": "QLNhaHang\\KhachHang\\UserControlKhachHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:24:57.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ThemKhachHang.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\KhachHang\\ThemKhachHang.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\KhachHang\\ThemKhachHang.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\KhachHang\\ThemKhachHang.cs [Design]",
+              "RelativeToolTip": "QLNhaHang\\KhachHang\\ThemKhachHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:24:55.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SuaKhachHang.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\KhachHang\\SuaKhachHang.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\KhachHang\\SuaKhachHang.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\KhachHang\\SuaKhachHang.cs [Design]",
+              "RelativeToolTip": "QLNhaHang\\KhachHang\\SuaKhachHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:24:53.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UserControlKhachHang.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\KhachHang\\UserControlKhachHang.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\KhachHang\\UserControlKhachHang.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\KhachHang\\UserControlKhachHang.cs",
+              "RelativeToolTip": "QLNhaHang\\KhachHang\\UserControlKhachHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJ0BAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-19T03:36:53.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "QLXuatKho_UI.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QuanLyKho\\QLXuatKho_UI.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\QuanLyKho\\QLXuatKho_UI.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QuanLyKho\\QLXuatKho_UI.cs [Design]",
+              "RelativeToolTip": "QLNhaHang\\QuanLyKho\\QLXuatKho_UI.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:08:13.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "QLNhapKho_UI.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QuanLyKho\\QLNhapKho_UI.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\QuanLyKho\\QLNhapKho_UI.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QuanLyKho\\QLNhapKho_UI.cs [Design]",
+              "RelativeToolTip": "QLNhaHang\\QuanLyKho\\QLNhapKho_UI.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:08:12.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "QLNhaCungCap_UI.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QuanLyKho\\QLNhaCungCap_UI.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\QuanLyKho\\QLNhaCungCap_UI.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QuanLyKho\\QLNhaCungCap_UI.cs [Design]",
+              "RelativeToolTip": "QLNhaHang\\QuanLyKho\\QLNhaCungCap_UI.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:08:11.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "QLNguyenLieu_UI.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QuanLyKho\\QLNguyenLieu_UI.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\QuanLyKho\\QLNguyenLieu_UI.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QuanLyKho\\QLNguyenLieu_UI.cs [Design]",
+              "RelativeToolTip": "QLNhaHang\\QuanLyKho\\QLNguyenLieu_UI.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:08:10.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "QLKho_Control_UI.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QuanLyKho\\QLKho_Control_UI.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\QuanLyKho\\QLKho_Control_UI.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QuanLyKho\\QLKho_Control_UI.cs [Design]",
+              "RelativeToolTip": "QLNhaHang\\QuanLyKho\\QLKho_Control_UI.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:08:08.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ChiTiet.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\DGVNhanVien\\ChiTiet.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\DGVNhanVien\\ChiTiet.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\DGVNhanVien\\ChiTiet.cs",
+              "RelativeToolTip": "QLNhaHang\\DGVNhanVien\\ChiTiet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:00:19.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ChiTiet.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\DGVNhanVien\\ChiTiet.Designer.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\DGVNhanVien\\ChiTiet.Designer.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\DGVNhanVien\\ChiTiet.Designer.cs",
+              "RelativeToolTip": "QLNhaHang\\DGVNhanVien\\ChiTiet.Designer.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAYwFkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:00:46.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ChiTiet.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\DGVNhanVien\\ChiTiet.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\DGVNhanVien\\ChiTiet.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\DGVNhanVien\\ChiTiet.cs [Design]",
+              "RelativeToolTip": "QLNhaHang\\DGVNhanVien\\ChiTiet.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:00:08.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "BCChi.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\BaoCaoDoanhThu\\BCChi.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\BaoCaoDoanhThu\\BCChi.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\BaoCaoDoanhThu\\BCChi.cs [Design]",
+              "RelativeToolTip": "QLNhaHang\\BaoCaoDoanhThu\\BCChi.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T17:32:26.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "BCDoanhThu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\BaoCaoDoanhThu\\BCDoanhThu.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\BaoCaoDoanhThu\\BCDoanhThu.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\BaoCaoDoanhThu\\BCDoanhThu.cs [Design]",
+              "RelativeToolTip": "QLNhaHang\\BaoCaoDoanhThu\\BCDoanhThu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T17:32:29.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "BCMenu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\BaoCaoDoanhThu\\BCMenu.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\BaoCaoDoanhThu\\BCMenu.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\BaoCaoDoanhThu\\BCMenu.cs [Design]",
+              "RelativeToolTip": "QLNhaHang\\BaoCaoDoanhThu\\BCMenu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T17:32:31.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\Form1.Designer.cs",
+              "RelativeToolTip": "QLNhaHang\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T15:39:39.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ChiTietHDNhap.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QuanLyKho\\Model\\ChiTietHDNhap.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\QuanLyKho\\Model\\ChiTietHDNhap.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QuanLyKho\\Model\\ChiTietHDNhap.cs",
+              "RelativeToolTip": "QLNhaHang\\QuanLyKho\\Model\\ChiTietHDNhap.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T15:15:34.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "HoaDon.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QuanLyKho\\Model\\HoaDon.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\QuanLyKho\\Model\\HoaDon.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\QuanLyKho\\Model\\HoaDon.cs",
+              "RelativeToolTip": "QLNhaHang\\QuanLyKho\\Model\\HoaDon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T15:15:37.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "dbo.KhachHang.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/D__KI1_NAM3_BTL_QLNHAHANG_QLNHAHANG_BIN_DEBUG_DATABASE_QLNH.MDF/True/SqlTable/dbo.KhachHang.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/D__KI1_NAM3_BTL_QLNHAHANG_QLNHAHANG_BIN_DEBUG_DATABASE_QLNH.MDF/True/SqlTable/dbo.KhachHang.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-09-11T07:39:54.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "dbo.NhanVien.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/D__KI1_NAM3_BTL_QLNHAHANG_QLNHAHANG_BIN_DEBUG_DATABASE_QLNH.MDF/True/SqlTable/dbo.NhanVien.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/D__KI1_NAM3_BTL_QLNHAHANG_QLNHAHANG_BIN_DEBUG_DATABASE_QLNH.MDF/True/SqlTable/dbo.NhanVien.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-09-11T07:34:51.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ThemKhachHang.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\KhachHang\\ThemKhachHang.cs",
+              "RelativeDocumentMoniker": "QLNhaHang\\KhachHang\\ThemKhachHang.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Videos\\QLNhaHang\\QLNhaHang\\KhachHang\\ThemKhachHang.cs",
+              "RelativeToolTip": "QLNhaHang\\KhachHang\\ThemKhachHang.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAYwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-19T03:45:04.514Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

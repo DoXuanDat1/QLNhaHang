@@ -1,0 +1,574 @@
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.AssemblyReference.cache
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Form1.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Properties.Resources.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.GenerateResource.cache
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.CoreCompileInputs.cache
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.BaoCaoDoanhThu.BCChi.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.BaoCaoDoanhThu.BCDoanhThu.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.BaoCaoDoanhThu.BCMenu.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongTinTaiKhoan.DoiMK.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongTinTaiKhoan.TaiKhoan.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\bin\Debug\QLNhaHang.exe.config
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\bin\Debug\QLNhaHang.exe
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\bin\Debug\QLNhaHang.pdb
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.Up2Date
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.exe
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.pdb
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Interface.Admin.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Interface.NhanVien.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.DGVNhanVien.ChiTiet.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.DatBanMonAn.ThanhToan.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.DatBanMonAn.UserControlDatBanMonAn.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.KhachHang.SuaKhachHang.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.KhachHang.ThemKhachHang.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.KhachHang.UserControlKhachHang.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.SuaMon.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.ThemMon.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.UserMenu.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.UserMenuItem.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.SuggestedBindingRedirects.cache
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.exe.config
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongKeHoaDon.ChiTietHoaDon.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongKeHoaDon.UserHoaDon.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\bin\Debug\ClosedXML.pdb
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\bin\Debug\ClosedXML.xml
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\bin\Debug\ClosedXML.Parser.xml
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\bin\Debug\DocumentFormat.OpenXml.xml
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\bin\Debug\ExcelNumberFormat.xml
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\bin\Debug\Microsoft.Bcl.HashCode.xml
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\bin\Debug\RBush.xml
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\bin\Debug\SixLabors.Fonts.xml
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\bin\Debug\System.Buffers.xml
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\bin\Debug\System.IO.Packaging.xml
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\bin\Debug\System.Memory.xml
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\bin\Debug\System.Numerics.Vectors.xml
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\QLNhaHang.exe.config
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\QLNhaHang.exe
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\QLNhaHang.pdb
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\ClosedXML.dll
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\ClosedXML.Parser.dll
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\DocumentFormat.OpenXml.dll
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\ExcelNumberFormat.dll
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\Guna.UI2.dll
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\Microsoft.Bcl.HashCode.dll
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\RBush.dll
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\SixLabors.Fonts.dll
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\System.Buffers.dll
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\System.IO.Packaging.dll
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\System.Memory.dll
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\System.Numerics.Vectors.dll
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\ClosedXML.pdb
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\ClosedXML.xml
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\ClosedXML.Parser.xml
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\DocumentFormat.OpenXml.xml
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\ExcelNumberFormat.xml
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\Microsoft.Bcl.HashCode.xml
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\RBush.xml
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\SixLabors.Fonts.xml
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\System.Buffers.xml
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\System.IO.Packaging.xml
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\System.Memory.xml
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\System.Numerics.Vectors.xml
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.AssemblyReference.cache
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.SuggestedBindingRedirects.cache
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.exe.config
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.BaoCaoDoanhThu.BCChi.resources
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.BaoCaoDoanhThu.BCDoanhThu.resources
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.BaoCaoDoanhThu.BCMenu.resources
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.DatBanMonAn.ThanhToan.resources
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.DatBanMonAn.UserControlDatBanMonAn.resources
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.DGVNhanVien.ChiTiet.resources
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Form1.resources
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Interface.Admin.resources
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Interface.NhanVien.resources
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.KhachHang.SuaKhachHang.resources
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.KhachHang.ThemKhachHang.resources
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.KhachHang.UserControlKhachHang.resources
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.SuaMon.resources
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.ThemMon.resources
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.UserMenu.resources
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.UserMenuItem.resources
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Properties.Resources.resources
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongKeHoaDon.ChiTietHoaDon.resources
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongKeHoaDon.UserHoaDon.resources
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongTinTaiKhoan.DoiMK.resources
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongTinTaiKhoan.TaiKhoan.resources
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.GenerateResource.cache
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.CoreCompileInputs.cache
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.Up2Date
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.exe
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.pdb
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.FormThongTinVaNhapLieu.ChiTietHoaDonNhap.resources
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.ChiTietLayNguyenLieu.resources
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.FormThongTinVaNhapLieu.Form_HoaDon.resources
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.FormThongTinVaNhapLieu.Form_ThemNL.resources
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.HoaDonNhap.resources
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLKho_Control_UI.resources
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLNguyenLieu_UI.resources
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLNhaCungCap_UI.resources
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLNhapKho_UI.resources
+D:\Ki1_Nam3\LTTQ\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLXuatKho_UI.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.FormThongTinVaNhapLieu.ChiTietHoaDonNhap.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.ChiTietLayNguyenLieu.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.FormThongTinVaNhapLieu.Form_HoaDon.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.FormThongTinVaNhapLieu.Form_ThemNL.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.HoaDonNhap.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLKho_Control_UI.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLNguyenLieu_UI.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLNhaCungCap_UI.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLNhapKho_UI.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLXuatKho_UI.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.AddNhanVien.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.ChamCongControl.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.ChamCongNV.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.LichLamViecControl.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.LuongNVControl.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.SuaThongTinNV.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.ThongTinControl.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.UserControlNhanVien.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.XaThaiNhanVien.resources
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\bin\Debug\bin\Debug\DataBase\QLNH.mdf
+D:\Ki1_Nam3\LTTQ\BT\QLNhaHang\QLNhaHang\bin\Debug\bin\Debug\DataBase\QLNH_log.ldf
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\bin\Debug\DataBase\QLNH.mdf
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\bin\Debug\DataBase\QLNH_log.ldf
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\QLNhaHang.exe.config
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\QLNhaHang.exe
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\QLNhaHang.pdb
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\ClosedXML.pdb
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\ClosedXML.xml
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\ClosedXML.Parser.xml
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\ExcelNumberFormat.xml
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\RBush.xml
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\SixLabors.Fonts.xml
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\System.Buffers.xml
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\System.IO.Packaging.xml
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\System.Memory.xml
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\System.Numerics.Vectors.xml
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.AssemblyReference.cache
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.SuggestedBindingRedirects.cache
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.exe.config
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.BaoCaoDoanhThu.BCChi.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.BaoCaoDoanhThu.BCDoanhThu.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.BaoCaoDoanhThu.BCMenu.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.DatBanMonAn.ThanhToan.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.DatBanMonAn.UserControlDatBanMonAn.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.DGVNhanVien.ChiTiet.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Form1.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Interface.Admin.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Interface.NhanVien.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.KhachHang.SuaKhachHang.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.KhachHang.ThemKhachHang.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.KhachHang.UserControlKhachHang.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.SuaMon.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.ThemMon.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.UserMenu.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.UserMenuItem.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Properties.Resources.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.AddNhanVien.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.ChamCongControl.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.ChamCongNV.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.LichLamViecControl.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.LuongNVControl.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.SuaThongTinNV.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.ThongTinControl.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.UserControlNhanVien.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.XaThaiNhanVien.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.FormThongTinVaNhapLieu.ChiTietHoaDonNhap.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.ChiTietLayNguyenLieu.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.FormThongTinVaNhapLieu.Form_HoaDon.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.FormThongTinVaNhapLieu.Form_ThemNL.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.HoaDonNhap.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLKho_Control_UI.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLNguyenLieu_UI.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLNhaCungCap_UI.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLNhapKho_UI.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLXuatKho_UI.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongKeHoaDon.ChiTietHoaDon.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongKeHoaDon.UserHoaDon.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongTinTaiKhoan.DoiMK.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongTinTaiKhoan.TaiKhoan.resources
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.GenerateResource.cache
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.CoreCompileInputs.cache
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.Up2Date
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.exe
+C:\Study\lập trình trực quan\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.pdb
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\bin\Debug\DataBase\QLNH.mdf
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\bin\Debug\DataBase\QLNH_log.ldf
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\QLNhaHang.exe.config
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\QLNhaHang.exe
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\QLNhaHang.pdb
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\ClosedXML.pdb
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\ClosedXML.xml
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\ClosedXML.Parser.xml
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\DocumentFormat.OpenXml.xml
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\ExcelNumberFormat.xml
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\RBush.xml
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\SixLabors.Fonts.xml
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\System.Buffers.xml
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\System.IO.Packaging.xml
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\System.Memory.xml
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\System.Numerics.Vectors.xml
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.AssemblyReference.cache
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.SuggestedBindingRedirects.cache
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.exe.config
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.BaoCaoDoanhThu.BCChi.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.BaoCaoDoanhThu.BCDoanhThu.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.BaoCaoDoanhThu.BCMenu.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.DatBanMonAn.ThanhToan.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.DatBanMonAn.UserControlDatBanMonAn.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.DGVNhanVien.ChiTiet.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Form1.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Interface.Admin.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Interface.NhanVien.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.KhachHang.SuaKhachHang.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.KhachHang.ThemKhachHang.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.KhachHang.UserControlKhachHang.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.SuaMon.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.ThemMon.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.UserMenu.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.UserMenuItem.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Properties.Resources.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.AddNhanVien.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.ChamCongControl.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.ChamCongNV.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.LichLamViecControl.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.LuongNVControl.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.SuaThongTinNV.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.ThongTinControl.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.UserControlNhanVien.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.XaThaiNhanVien.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.FormThongTinVaNhapLieu.ChiTietHoaDonNhap.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.ChiTietLayNguyenLieu.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.FormThongTinVaNhapLieu.Form_HoaDon.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.FormThongTinVaNhapLieu.Form_ThemNL.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.HoaDonNhap.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLKho_Control_UI.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLNguyenLieu_UI.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLNhaCungCap_UI.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLNhapKho_UI.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLXuatKho_UI.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongKeHoaDon.ChiTietHoaDon.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongKeHoaDon.UserHoaDon.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongTinTaiKhoan.DoiMK.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongTinTaiKhoan.TaiKhoan.resources
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.GenerateResource.cache
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.CoreCompileInputs.cache
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.Up2Date
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.exe
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.pdb
+C:\BTVN\QLNhaHang\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.DatBanMonAn.ChiTietDatBan.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\bin\Debug\bin\Debug\DataBase\QLNH.mdf
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\bin\Debug\bin\Debug\DataBase\QLNH_log.ldf
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\bin\Debug\QLNhaHang.exe.config
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\bin\Debug\QLNhaHang.exe
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\bin\Debug\QLNhaHang.pdb
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\bin\Debug\ClosedXML.pdb
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\bin\Debug\ClosedXML.xml
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\bin\Debug\ClosedXML.Parser.xml
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\bin\Debug\DocumentFormat.OpenXml.xml
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\bin\Debug\ExcelNumberFormat.xml
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\bin\Debug\Microsoft.Bcl.HashCode.xml
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\bin\Debug\RBush.xml
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\bin\Debug\SixLabors.Fonts.xml
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\bin\Debug\System.Buffers.xml
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\bin\Debug\System.IO.Packaging.xml
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\bin\Debug\System.Memory.xml
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\bin\Debug\System.Numerics.Vectors.xml
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.AssemblyReference.cache
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.SuggestedBindingRedirects.cache
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.exe.config
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.BaoCaoDoanhThu.BCChi.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.BaoCaoDoanhThu.BCDoanhThu.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.BaoCaoDoanhThu.BCMenu.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.DatBanMonAn.ChiTietDatBan.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.DatBanMonAn.ThanhToan.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.DatBanMonAn.UserControlDatBanMonAn.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.DGVNhanVien.ChiTiet.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Form1.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Interface.Admin.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Interface.NhanVien.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.KhachHang.SuaKhachHang.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.KhachHang.ThemKhachHang.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.KhachHang.UserControlKhachHang.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.SuaMon.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.ThemMon.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.UserMenu.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.UserMenuItem.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Properties.Resources.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.AddNhanVien.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.ChamCongControl.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.ChamCongNV.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.LichLamViecControl.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.LuongNVControl.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.SuaThongTinNV.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.ThongTinControl.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.UserControlNhanVien.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.XaThaiNhanVien.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.FormThongTinVaNhapLieu.ChiTietHoaDonNhap.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.ChiTietLayNguyenLieu.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.FormThongTinVaNhapLieu.Form_HoaDon.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.FormThongTinVaNhapLieu.Form_ThemNL.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.HoaDonNhap.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLKho_Control_UI.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLNguyenLieu_UI.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLNhaCungCap_UI.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLNhapKho_UI.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLXuatKho_UI.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongKeHoaDon.ChiTietHoaDon.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongKeHoaDon.UserHoaDon.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongTinTaiKhoan.DoiMK.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongTinTaiKhoan.TaiKhoan.resources
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.GenerateResource.cache
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.CoreCompileInputs.cache
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.Up2Date
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.exe
+D:\Ki1_Nam3\NCKH\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.pdb
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\bin\Debug\bin\Debug\DataBase\QLNH.mdf
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\bin\Debug\bin\Debug\DataBase\QLNH_log.ldf
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\bin\Debug\QLNhaHang.exe.config
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\bin\Debug\QLNhaHang.exe
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\bin\Debug\QLNhaHang.pdb
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\bin\Debug\ClosedXML.pdb
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\bin\Debug\ClosedXML.xml
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\bin\Debug\ClosedXML.Parser.xml
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\bin\Debug\DocumentFormat.OpenXml.xml
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\bin\Debug\ExcelNumberFormat.xml
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\bin\Debug\Microsoft.Bcl.HashCode.xml
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\bin\Debug\RBush.xml
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\bin\Debug\SixLabors.Fonts.xml
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\bin\Debug\System.Buffers.xml
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\bin\Debug\System.IO.Packaging.xml
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\bin\Debug\System.Memory.xml
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\bin\Debug\System.Numerics.Vectors.xml
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.AssemblyReference.cache
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.SuggestedBindingRedirects.cache
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.exe.config
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.BaoCaoDoanhThu.BCChi.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.BaoCaoDoanhThu.BCDoanhThu.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.BaoCaoDoanhThu.BCMenu.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.DatBanMonAn.ChiTietDatBan.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.DatBanMonAn.ThanhToan.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.DatBanMonAn.UserControlDatBanMonAn.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.DGVNhanVien.ChiTiet.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Form1.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Interface.Admin.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Interface.NhanVien.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.KhachHang.SuaKhachHang.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.KhachHang.ThemKhachHang.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.KhachHang.UserControlKhachHang.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.SuaMon.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.ThemMon.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.UserMenu.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.UserMenuItem.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Properties.Resources.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.AddNhanVien.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.ChamCongControl.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.ChamCongNV.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.LichLamViecControl.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.LuongNVControl.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.SuaThongTinNV.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.ThongTinControl.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.UserControlNhanVien.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.XaThaiNhanVien.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.FormThongTinVaNhapLieu.ChiTietHoaDonNhap.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.ChiTietLayNguyenLieu.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.FormThongTinVaNhapLieu.Form_HoaDon.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.FormThongTinVaNhapLieu.Form_ThemNL.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.HoaDonNhap.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLKho_Control_UI.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLNguyenLieu_UI.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLNhaCungCap_UI.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLNhapKho_UI.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLXuatKho_UI.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongKeHoaDon.ChiTietHoaDon.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongKeHoaDon.UserHoaDon.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongTinTaiKhoan.DoiMK.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongTinTaiKhoan.TaiKhoan.resources
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.GenerateResource.cache
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.CoreCompileInputs.cache
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.Up2Date
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.exe
+D:\Ki1_Nam3\BTL\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.pdb
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\bin\Debug\DataBase\QLNH.mdf
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\bin\Debug\DataBase\QLNH_log.ldf
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\QLNhaHang.exe.config
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\QLNhaHang.exe
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\QLNhaHang.pdb
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\ClosedXML.pdb
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\ClosedXML.xml
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\ClosedXML.Parser.xml
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\ExcelNumberFormat.xml
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\RBush.xml
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\SixLabors.Fonts.xml
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\System.Buffers.xml
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\System.IO.Packaging.xml
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\System.Memory.xml
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.AssemblyReference.cache
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.SuggestedBindingRedirects.cache
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.exe.config
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.BaoCaoDoanhThu.BCChi.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.BaoCaoDoanhThu.BCDoanhThu.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.BaoCaoDoanhThu.BCMenu.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.DatBanMonAn.ChiTietDatBan.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.DatBanMonAn.ThanhToan.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.DatBanMonAn.UserControlDatBanMonAn.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.DGVNhanVien.ChiTiet.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Form1.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Interface.Admin.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Interface.NhanVien.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.KhachHang.SuaKhachHang.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.KhachHang.ThemKhachHang.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.KhachHang.UserControlKhachHang.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.SuaMon.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.ThemMon.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.UserMenu.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.UserMenuItem.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Properties.Resources.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.AddNhanVien.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.ChamCongControl.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.ChamCongNV.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.LichLamViecControl.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.LuongNVControl.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.SuaThongTinNV.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.ThongTinControl.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.UserControlNhanVien.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.XaThaiNhanVien.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.FormThongTinVaNhapLieu.ChiTietHoaDonNhap.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.ChiTietLayNguyenLieu.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.FormThongTinVaNhapLieu.Form_HoaDon.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.FormThongTinVaNhapLieu.Form_ThemNL.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.HoaDonNhap.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLKho_Control_UI.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLNguyenLieu_UI.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLNhaCungCap_UI.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLNhapKho_UI.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLXuatKho_UI.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongKeHoaDon.ChiTietHoaDon.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongKeHoaDon.UserHoaDon.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongTinTaiKhoan.DoiMK.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongTinTaiKhoan.TaiKhoan.resources
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.GenerateResource.cache
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.CoreCompileInputs.cache
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.Up2Date
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.exe
+C:\Users\toan0\Downloads\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.pdb
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\bin\Debug\DataBase\QLNH.mdf
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\bin\Debug\DataBase\QLNH_log.ldf
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\QLNhaHang.exe.config
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\QLNhaHang.exe
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\QLNhaHang.pdb
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.AssemblyReference.cache
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.BaoCaoDoanhThu.BCChi.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.BaoCaoDoanhThu.BCDoanhThu.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.BaoCaoDoanhThu.BCMenu.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.DatBanMonAn.ChiTietDatBan.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.DatBanMonAn.ThanhToan.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.DatBanMonAn.UserControlDatBanMonAn.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.DGVNhanVien.ChiTiet.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Form1.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Interface.Admin.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Interface.NhanVien.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.KhachHang.SuaKhachHang.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.KhachHang.ThemKhachHang.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.KhachHang.UserControlKhachHang.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.SuaMon.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.ThemMon.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.UserMenu.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Menu.UserMenuItem.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Properties.Resources.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.AddNhanVien.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.ChamCongControl.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.ChamCongNV.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.LichLamViecControl.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.LuongNVControl.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.SuaThongTinNV.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.ThongTinControl.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.UserControlNhanVien.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.XaThaiNhanVien.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.FormThongTinVaNhapLieu.ChiTietHoaDonNhap.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.ChiTietLayNguyenLieu.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.FormThongTinVaNhapLieu.Form_HoaDon.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.FormThongTinVaNhapLieu.Form_ThemNL.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.HoaDonNhap.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLKho_Control_UI.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLNguyenLieu_UI.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLNhaCungCap_UI.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLNhapKho_UI.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLXuatKho_UI.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongKeHoaDon.ChiTietHoaDon.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongKeHoaDon.UserHoaDon.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongTinTaiKhoan.DoiMK.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongTinTaiKhoan.TaiKhoan.resources
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.GenerateResource.cache
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.CoreCompileInputs.cache
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.Up2Date
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.exe
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.pdb
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\Irony.dll
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\bin\Debug\XLParser.dll
+E:\DEV_Tdew\LTTQ\QLNhaHang\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.exe.config
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.AssemblyReference.cache
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.BaoCaoDoanhThu.BCChi.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.BaoCaoDoanhThu.BCDoanhThu.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.BaoCaoDoanhThu.BCMenu.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.DGVNhanVien.ChiTiet.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Form1.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Interface.Admin.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Interface.NhanVien.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.KhachHang.SuaKhachHang.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.KhachHang.ThemKhachHang.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.KhachHang.UserControlKhachHang.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.Properties.Resources.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.AddNhanVien.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.ChamCongControl.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.ChamCongNV.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.LichLamViecControl.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.LuongNVControl.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.SuaThongTinNV.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.ThongTinControl.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.UserControlNhanVien.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QLNhanVien.XaThaiNhanVien.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.FormThongTinVaNhapLieu.ChiTietHoaDonNhap.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.ChiTietLayNguyenLieu.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.FormThongTinVaNhapLieu.Form_HoaDon.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.FormThongTinVaNhapLieu.Form_ThemNL.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.HoaDonNhap.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLKho_Control_UI.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLNguyenLieu_UI.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLNhaCungCap_UI.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLNhapKho_UI.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.QuanLyKho.QLXuatKho_UI.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongKeHoaDon.ChiTietHoaDon.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.ThongKeHoaDon.UserHoaDon.resources
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.GenerateResource.cache
+C:\Users\LENOVO\Videos\QLNhaHang\QLNhaHang\obj\Debug\QLNhaHang.csproj.CoreCompileInputs.cache
